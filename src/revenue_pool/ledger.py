@@ -1,2 +1,2 @@
 def reserve(flows):
-    return sum(flows)
+    return sum(map(int, flows))
